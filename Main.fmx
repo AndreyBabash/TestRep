@@ -1,0 +1,190 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 480
+  ClientWidth = 665
+  Fill.Kind = Solid
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object ToolBar1: TToolBar
+    Size.Width = 665.000000000000000000
+    Size.Height = 49.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object Label1: TLabel
+      Align = Client
+      StyledSettings = [Family]
+      Size.Width = 368.000000000000000000
+      Size.Height = 49.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      TextSettings.FontColor = claChartreuse
+      TextSettings.HorzAlign = Center
+      Text = 'ARGB'
+      TabOrder = 0
+    end
+    object ColorButton1: TColorButton
+      Align = Right
+      Color = claBlack
+      Position.X = 368.000000000000000000
+      Size.Width = 297.000000000000000000
+      Size.Height = 49.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+    end
+  end
+  object Label2: TLabel
+    Align = Top
+    Position.Y = 281.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'G'
+    TabOrder = 6
+  end
+  object TrackBar1: TTrackBar
+    Align = Top
+    CanParentFocus = True
+    Max = 255.000000000000000000
+    Orientation = Horizontal
+    Position.Y = 226.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 19.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 10
+    Value = 255.000000000000000000
+    OnChange = TrackBar1Change
+  end
+  object TrackBar2: TTrackBar
+    Align = Top
+    CanParentFocus = True
+    Max = 255.000000000000000000
+    Orientation = Horizontal
+    Position.Y = 262.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 19.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 9
+    OnChange = TrackBar1Change
+  end
+  object TrackBar3: TTrackBar
+    Align = Top
+    CanParentFocus = True
+    Max = 255.000000000000000000
+    Orientation = Horizontal
+    Position.Y = 298.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 19.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 8
+    OnChange = TrackBar1Change
+  end
+  object TrackBar4: TTrackBar
+    Align = Top
+    CanParentFocus = True
+    Max = 255.000000000000000000
+    Orientation = Horizontal
+    Position.Y = 334.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 19.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 7
+    OnChange = TrackBar1Change
+  end
+  object Label3: TLabel
+    Align = Top
+    Position.Y = 317.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'B'
+    TabOrder = 5
+  end
+  object Label4: TLabel
+    Align = Top
+    Position.Y = 209.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'A'
+    TabOrder = 4
+  end
+  object Label5: TLabel
+    Align = Top
+    Position.Y = 245.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'R'
+    TabOrder = 1
+  end
+  object Label6: TLabel
+    Align = Top
+    Position.Y = 49.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = #1057#1080#1084#1074#1086#1083
+    TabOrder = 3
+  end
+  object Edit1: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    Align = Top
+    TabOrder = 12
+    Position.Y = 66.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Button1: TButton
+    Align = Top
+    Position.Y = 88.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 14
+    Text = #1054#1090#1088#1080#1084#1072#1090#1080' '#1082#1086#1076' '#1089#1080#1084#1074#1086#1083#1072
+    OnClick = Button1Click
+  end
+  object Edit2: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    Align = Top
+    TabOrder = 11
+    Position.Y = 146.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label7: TLabel
+    Align = Top
+    Position.Y = 129.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = #1050#1086#1076' '#1089#1080#1084#1074#1086#1083#1072
+    TabOrder = 2
+  end
+  object Button2: TButton
+    Align = Top
+    Position.Y = 168.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 13
+    Text = #1054#1090#1088#1080#1084#1072#1090#1080' '#1089#1080#1084#1074#1086#1083' '#1079#1072' '#1082#1086#1076#1086#1084
+    OnClick = Button2Click
+  end
+  object Label8: TLabel
+    Align = Top
+    Margins.Top = 5.000000000000000000
+    Position.Y = 358.000000000000000000
+    Size.Width = 665.000000000000000000
+    Size.Height = 123.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 15
+  end
+end
